@@ -43,6 +43,8 @@ Case "Open"
 
 Case "Enclosed"
 
+https://cad.onshape.com/documents/dcf9f9090ae94f07538aa638/w/97ae57637dcf9671d69a99e6/e/3f800c85e80d608feb211add
+
 <img width="701" height="525" alt="Screenshot 2026-12-14 174504" src="https://github.com/user-attachments/assets/05743b29-ba8c-4fb7-a9c8-17edae388407" />
 
 ## Firmware
