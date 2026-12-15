@@ -86,6 +86,7 @@ Early: This is the first version of my "holocube" series, "Lyrics" is just a ver
 ## Bonus
 
 Concept Idea
+
 <img width="740" height="606" alt="Screenshot 2026-12-12 124622" src="https://github.com/user-attachments/assets/3b61d946-3f50-41ad-8f1f-38b378880dd0" />
 
 Working tests
