@@ -57,7 +57,7 @@ https://cad.onshape.com/documents/dcf9f9090ae94f07538aa638/w/97ae57637dcf9671d69
 
 Lyrics Version:
 
-Download the hole folder "Software"
+Download the hole folder "Software" / Also download arduino-cli and put in the same folder (software)
 
 Open the file called "flasher.py" and connect your esp32-c3 to your pc
 <img width="603" height="30" alt="image" src="https://github.com/user-attachments/assets/5313e1a1-c7a4-4b65-974d-c5550eb557bf" />
