@@ -58,7 +58,7 @@ https://cad.onshape.com/documents/dcf9f9090ae94f07538aa638/w/97ae57637dcf9671d69
 
 <img width="814" height="925" alt="image" src="https://github.com/user-attachments/assets/917d154a-e46d-49d7-ba0b-71428e15e278" />
 
-## How it works
+## Setup/installation instructions
 
 Lyrics Version:
 
