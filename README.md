@@ -90,7 +90,7 @@ After it says its ready you can put in the Ip it just showed on screen (or leave
 
 Credits: 
 - Omocat (Small Cat in Program)
-- Sia (Song )
+- Sia Furler, Greg Kurstin (Example Song)
 - My Friend gave me the idea
 Early: This is the first version of my "holocube" series, "Lyrics" is just a version of the small "holocube", i will make more holocubes with different sizes but this will be the github for all the small holocube stuff. (0.42 Oled)
 
