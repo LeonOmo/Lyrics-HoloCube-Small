@@ -1,8 +1,8 @@
 #pragma once
 #define TARGET_LOLIN_D32
 #define HAS_WIFI 1
-#define WIFI_SSID "W-LAN_oben"
-#define WIFI_PASS "annalenaleon"
+#define WIFI_SSID 
+#define WIFI_PASS 
 #define UDP_PORT 4210
 #define DEFAULT_STYLE "spotify"
 #define DEFAULT_THEME "classic"
