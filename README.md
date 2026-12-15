@@ -60,7 +60,7 @@ Put in what you will be using in this case, Esp32-c3 and 0.42 Oled
 <img width="804" height="110" alt="image" src="https://github.com/user-attachments/assets/3f71cb40-1143-4867-b95a-cca054fcc993" />
 
 Put in your wifi SSID (Name) and the password to it.
-<img width="468" height="86" alt="image" src="https://github.com/user-attachments/assets/82418ce0-e00d-48a2-810b-eb1d0feaae84" />
+<img width="810" height="80" alt="image" src="https://github.com/user-attachments/assets/b0e030a3-dc49-4ab5-88a5-0948d366db5b" />
 
 Last thing before flashing will be to put in which port the esp32-c3 is connected to right now
 <img width="799" height="38" alt="image" src="https://github.com/user-attachments/assets/9357c8d4-27fa-4e99-8c55-8e02e92a4ea8" />
