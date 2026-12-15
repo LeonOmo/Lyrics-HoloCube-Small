@@ -32,6 +32,11 @@ Lyrics Version:
 ## Tools
 
 - Arduino IDE (C++): Microcontroller programming
+- Libarys
+  - <Adafruit_GFX.h>
+  - <Adafruit_SSD1306.h>
+- Boards
+  - Esp32 (expressif)
 - Visual Code Studio (Python): Software Program
 - Paint: Concept Making
 
