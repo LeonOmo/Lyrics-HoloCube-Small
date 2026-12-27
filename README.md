@@ -1,4 +1,4 @@
-# Lyrics-HoloCube-Small
+# HoloCube-Small
 
 a project to display song lyrics on a screen over wifi with a hologram cube. Guide below
 
